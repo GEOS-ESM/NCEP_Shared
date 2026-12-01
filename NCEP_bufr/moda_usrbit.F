@@ -1,8 +1,8 @@
-	MODULE MODA_USRBIT
+      MODULE MODA_USRBIT
 
 #ifndef MAXSS_H
 #define MAXSS_H
-	  USE MODV_MAXSS
+        USE MODV_MAXSS
 #endif
 
 #ifdef DYNAMIC_ALLOCATION

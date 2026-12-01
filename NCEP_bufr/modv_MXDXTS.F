@@ -1,4 +1,4 @@
-	MODULE MODV_MXDXTS
+      MODULE MODV_MXDXTS
 
 C	  MXDXTS is the maximum number of dictionary tables that can
 C	  be stored for use with BUFR messages in internal memory.

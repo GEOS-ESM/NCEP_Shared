@@ -1,4 +1,4 @@
-	MODULE MODV_MXBTMSE
+      MODULE MODV_MXBTMSE
 
 C	  MXBTMSE is the maximum number of entries that can be set
 C	  within a bitmap.  An entry is "set" if the bit has a value

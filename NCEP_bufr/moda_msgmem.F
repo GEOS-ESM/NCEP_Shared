@@ -1,23 +1,23 @@
-	MODULE MODA_MSGMEM
+      MODULE MODA_MSGMEM
 
 #ifndef MAXMSG_H
 #define MAXMSG_H
-	  USE MODV_MAXMSG
+        USE MODV_MAXMSG
 #endif
 
 #ifndef MAXMEM_H
 #define MAXMEM_H
-	  USE MODV_MAXMEM
+        USE MODV_MAXMEM
 #endif
 
 #ifndef MXDXTS_H
 #define MXDXTS_H
-	  USE MODV_MXDXTS
+        USE MODV_MXDXTS
 #endif
 
 #ifndef MXMSGL_H
 #define MXMSGL_H
-	  USE MODV_MXMSGL
+        USE MODV_MXMSGL
 #endif
 
 	  INTEGER :: MUNIT

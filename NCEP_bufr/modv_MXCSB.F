@@ -1,4 +1,4 @@
-	MODULE MODV_MXCSB
+      MODULE MODV_MXCSB
 
 C	  MXCSB is the maximum number of subsets that can be written
 C	  into a compressed BUFR message by the BUFRLIB software.

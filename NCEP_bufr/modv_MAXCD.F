@@ -1,4 +1,4 @@
-	MODULE MODV_MAXCD
+      MODULE MODV_MAXCD
 
 C	  MAXCD is the maximum number of child descriptors that can
 C	  be included within the sequence definition of a Table D

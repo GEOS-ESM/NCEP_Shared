@@ -1,4 +1,4 @@
-	MODULE MODV_MXRST
+      MODULE MODV_MXRST
 
 C	  MXRST is the maximum number of "long" character strings (i.e.
 C	  greater than 8 bytes) that can be read from a subset of a

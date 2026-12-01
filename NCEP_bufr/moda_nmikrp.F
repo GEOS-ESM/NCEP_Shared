@@ -1,8 +1,8 @@
-	MODULE MODA_NMIKRP
+      MODULE MODA_NMIKRP
 
 #ifndef MAXCD_H
 #define MAXCD_H
-	  USE MODV_MAXCD
+        USE MODV_MAXCD
 #endif
 
 #ifdef DYNAMIC_ALLOCATION

@@ -1,8 +1,8 @@
-	MODULE MODA_IVAL
+      MODULE MODA_IVAL
 
 #ifndef MAXSS_H
 #define MAXSS_H
-	  USE MODV_MAXSS
+        USE MODV_MAXSS
 #endif
 
 #ifdef DYNAMIC_ALLOCATION

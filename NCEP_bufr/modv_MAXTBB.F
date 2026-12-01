@@ -1,4 +1,4 @@
-	MODULE MODV_MAXTBB
+      MODULE MODV_MAXTBB
 
 C	  MAXTBB is the maximum number of entries in the internal BUFR
 C	  Table B for each BUFR file that is connected to the BUFRLIB

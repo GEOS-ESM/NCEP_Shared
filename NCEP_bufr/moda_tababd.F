@@ -1,23 +1,23 @@
-	MODULE MODA_TABABD
+      MODULE MODA_TABABD
 
 #ifndef MAXTBA_H
 #define MAXTBA_H
-	  USE MODV_MAXTBA
+        USE MODV_MAXTBA
 #endif
 
 #ifndef MAXTBB_H
 #define MAXTBB_H
-	  USE MODV_MAXTBB
+        USE MODV_MAXTBB
 #endif
 
 #ifndef MAXTBD_H
 #define MAXTBD_H
-	  USE MODV_MAXTBD
+        USE MODV_MAXTBD
 #endif
 
 #ifndef NFILES_H
 #define NFILES_H
-	  USE MODV_NFILES
+        USE MODV_NFILES
 #endif
 
 #ifdef DYNAMIC_ALLOCATION

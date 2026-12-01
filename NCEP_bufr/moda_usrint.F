@@ -1,13 +1,13 @@
-	MODULE MODA_USRINT
+      MODULE MODA_USRINT
 
 #ifndef MAXSS_H
 #define MAXSS_H
-	  USE MODV_MAXSS
+        USE MODV_MAXSS
 #endif
 
 #ifndef NFILES_H
 #define NFILES_H
-	  USE MODV_NFILES
+        USE MODV_NFILES
 #endif
 
 #ifdef DYNAMIC_ALLOCATION

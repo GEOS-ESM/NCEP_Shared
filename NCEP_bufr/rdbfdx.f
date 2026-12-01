@@ -77,7 +77,7 @@ C   MACHINE:  PORTABLE TO ALL PLATFORMS
 C
 C$$$
 
-	USE MODA_MGWA
+      USE MODA_MGWA
 
 	INCLUDE 'bufrlib.prm'
 

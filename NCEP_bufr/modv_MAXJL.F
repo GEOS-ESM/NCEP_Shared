@@ -1,4 +1,4 @@
-	MODULE MODV_MAXJL
+      MODULE MODV_MAXJL
 
 C	  MAXJL is the maximum number of entries in the internal
 C	  jump/link table.

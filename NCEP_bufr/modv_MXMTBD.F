@@ -1,4 +1,4 @@
-	MODULE MODV_MXMTBD
+      MODULE MODV_MXMTBD
 
 C	  MXMTBD is the maximum number of entries in the master
 C	  BUFR Table D.

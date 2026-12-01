@@ -1,8 +1,8 @@
-	MODULE MODA_RLCCMN
+      MODULE MODA_RLCCMN
 
 #ifndef MXRST_H
 #define MXRST_H
-	  USE MODV_MXRST
+        USE MODV_MXRST
 #endif
 
 	  INTEGER :: NRST

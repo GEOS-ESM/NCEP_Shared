@@ -1,4 +1,4 @@
-	MODULE MODV_MAXMEM
+      MODULE MODV_MAXMEM
 
 C	  MAXMEM is the maximum number of bytes that can be used to
 C	  store BUFR messages within internal memory.

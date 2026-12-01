@@ -1,8 +1,8 @@
-	MODULE MODA_MGWB
+      MODULE MODA_MGWB
 
 #ifndef MXMSGL_H
 #define MXMSGL_H
-	  USE MODV_MXMSGL
+        USE MODV_MXMSGL
 #endif
 
 #ifdef DYNAMIC_ALLOCATION

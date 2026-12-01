@@ -1,4 +1,4 @@
-	MODULE MODV_MXMSGL
+      MODULE MODV_MXMSGL
 
 C	  MXMSGL is the maximum length (in bytes) of a BUFR message that
 C	  can be read or written by the BUFRLIB software.

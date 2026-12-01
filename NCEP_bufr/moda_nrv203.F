@@ -1,8 +1,8 @@
-	MODULE MODA_NRV203
+      MODULE MODA_NRV203
 
 #ifndef MXNRV_H
 #define MXNRV_H
-	  USE MODV_MXNRV
+        USE MODV_MXNRV
 #endif
 
 	  INTEGER :: NNRV
