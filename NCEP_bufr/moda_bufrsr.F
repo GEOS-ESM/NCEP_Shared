@@ -1,13 +1,13 @@
-	MODULE MODA_BUFRSR
+      MODULE MODA_BUFRSR
 
 #ifndef MXMSGL_H
 #define MXMSGL_H
-	  USE MODV_MXMSGL
+        USE MODV_MXMSGL
 #endif
 
 #ifndef NFILES_H
 #define NFILES_H
-	  USE MODV_NFILES
+        USE MODV_NFILES
 #endif
 
 	  INTEGER :: JUNN

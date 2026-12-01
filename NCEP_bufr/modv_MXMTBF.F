@@ -1,4 +1,4 @@
-	MODULE MODV_MXMTBF
+      MODULE MODV_MXMTBF
 
 C	  MXMTBF is the maximum number of entries in the master
 C	  BUFR Code/Flag tables.

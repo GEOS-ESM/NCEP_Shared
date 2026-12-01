@@ -1,8 +1,8 @@
-	MODULE MODA_TABLES
+      MODULE MODA_TABLES
 
 #ifndef MAXJL_H
 #define MAXJL_H
-	  USE MODV_MAXJL
+        USE MODV_MAXJL
 #endif
 
 	  INTEGER :: MAXTAB

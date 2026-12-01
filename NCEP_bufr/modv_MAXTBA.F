@@ -1,4 +1,4 @@
-	MODULE MODV_MAXTBA
+      MODULE MODV_MAXTBA
 
 C	  MAXTBA is the maximum number of entries in the internal BUFR
 C	  Table A for each BUFR file that is connected to the BUFRLIB

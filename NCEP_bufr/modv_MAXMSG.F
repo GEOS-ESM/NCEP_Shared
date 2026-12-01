@@ -1,4 +1,4 @@
-	MODULE MODV_MAXMSG
+      MODULE MODV_MAXMSG
 
 C	  MAXMSG is the maximum number of BUFR messages that can be
 C	  stored within internal memory.

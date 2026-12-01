@@ -1,23 +1,23 @@
-	MODULE MODA_BITMAPS
+      MODULE MODA_BITMAPS
 
 #ifndef MXBTM_H
 #define MXBTM_H
-	  USE MODV_MXBTM
+        USE MODV_MXBTM
 #endif
 
 #ifndef MXBTMSE_H
 #define MXBTMSE_H
-	  USE MODV_MXBTMSE
+        USE MODV_MXBTMSE
 #endif
 
 #ifndef MXTCO_H
 #define MXTCO_H
-	  USE MODV_MXTCO
+        USE MODV_MXTCO
 #endif
 
 #ifndef MXTAMC_H
 #define MXTAMC_H
-	  USE MODV_MXTAMC
+        USE MODV_MXTAMC
 #endif
 
 	  INTEGER :: NBTM

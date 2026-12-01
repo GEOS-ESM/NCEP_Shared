@@ -1,8 +1,8 @@
-	MODULE MODA_IVTTMP
+      MODULE MODA_IVTTMP
 
 #ifndef MAXJL_H
 #define MAXJL_H
-	  USE MODV_MAXJL
+        USE MODV_MAXJL
 #endif
 
 #ifdef DYNAMIC_ALLOCATION

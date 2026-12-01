@@ -1,4 +1,4 @@
-	MODULE MODA_IFOPBF
+      MODULE MODA_IFOPBF
 
 C	  IFOPBF is a flag variable which keeps track of whether
 C	  subroutine OPENBF has already been called:

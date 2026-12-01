@@ -1,4 +1,4 @@
-	MODULE MODV_MXTAMC
+      MODULE MODV_MXTAMC
 
 C	  MXTAMC is the maximum number of Table A (subset) mnemonics
 C	  in the jump/link table which contain at least one Table C

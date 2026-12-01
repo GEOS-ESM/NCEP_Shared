@@ -1,4 +1,4 @@
-	MODULE MODV_NFILES
+      MODULE MODV_NFILES
 
 C	  NFILES is the maximum number of BUFR files that can be
 C	  connected to the BUFRLIB software (for reading or writing)

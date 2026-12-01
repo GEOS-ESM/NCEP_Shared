@@ -1,4 +1,4 @@
-	MODULE MODV_MXTCO
+      MODULE MODV_MXTCO
 
 C	  MXTCO is the maximum number of Table C operators with an
 C	  X value of 21 or greater that can appear in the definition

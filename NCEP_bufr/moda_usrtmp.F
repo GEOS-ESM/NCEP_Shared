@@ -1,8 +1,8 @@
-	MODULE MODA_USRTMP
+      MODULE MODA_USRTMP
 
 #ifndef MAXJL_H
 #define MAXJL_H
-	  USE MODV_MAXJL
+        USE MODV_MAXJL
 #endif
 
 	  PARAMETER ( MAXRCR = 100 )

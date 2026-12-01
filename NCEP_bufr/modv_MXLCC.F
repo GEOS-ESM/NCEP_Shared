@@ -1,4 +1,4 @@
-	MODULE MODV_MXLCC
+      MODULE MODV_MXLCC
 
 C	  MXLCC is the maximum length of a character string that can be
 C	  written into a subset of a compressed BUFR message by the
